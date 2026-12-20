@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/abramoomar97-hash/clyra-aggiornamenti/releases/download/v1.1.0/Clyra.dmg",
-  "sha256": "b9cc0482432e8d0342708c7cc8aa16b2a797e0ee2f8aadb1b2e4cc6375821e2f",
-  "size": 155859937,
-  "notes": "Nuova sezione Audio::Rende più pulite le voci e le porta allo stesso volume\nMusica più bassa quando si parla::Nel Montaggio a tempo la musica si abbassa da sola sotto i discorsi\nMatch colori più veloce\nMiglioramenti stabilità",
-  "date": "2026-12-10",
-  "sig": "HioT7QTm2VUTG0SrSGvZvJwm8ganuqCjbKQI2ulX5szg7xmXqReQ9ZZUxGMzKoj5dHjsWjyEU0s3m-Dnt9pLeA"
+  "version": "1.1.1",
+  "url": "https://github.com/abramoomar97-hash/clyra-aggiornamenti/releases/download/v1.1.1/Clyra.dmg",
+  "sha256": "0f9223733a973d7996d214966ef4117222ce74771090be23442fcf579ff21fa6",
+  "size": 155862579,
+  "notes": "Fix vari",
+  "date": "2026-12-20",
+  "sig": "f429ZxreJ6OSJxMc9MCRde9c3XEFiif98-VUIZPkZtVbryBDWRf_0Y-cEW-Ar-WVFdHz3FSOMybxxyWrNNL5Vw"
 }
